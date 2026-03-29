@@ -1,0 +1,8 @@
+.box{
+    width: 100px;
+    height: 100px;
+    font-size: 1.5rem;
+    background-color: aquamarine;
+    margin: 100px auto;
+    transform: rotate(30deg);
+}

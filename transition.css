@@ -1,0 +1,15 @@
+.box{
+    width:300px ;
+    height:200px ;
+    background-color: beige ;
+    /* transition-property: background;
+    transition-duration: 4s; */
+    transition: background 5s ease-in-out, width 2s ease-in-out, height 2s ease-in-out ;
+     
+    
+}
+.box:hover{
+    background-color: black;
+    width: 800px;
+    height: 80px;
+}

@@ -1,0 +1,634 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    font-family: 'montserrat',sans-serif;
+    line-height: 1.7;
+}
+ul li{
+    list-style: none;
+}
+.navbar a:link{
+    font-size: 1.6rem;
+    text-decoration: none;
+    color: aquamarine;
+}
+.navbar a:visited{
+    color: aliceblue;
+}
+.navbar a:hover{
+    color: red;
+}
+.navbar a:active{
+    color: pink;
+}
+
+.heading1{
+    font-size: 35px;
+    letter-spacing: 0.15em;
+    word-spacing: 10px;
+    color: beige;
+    text-align: center;
+    margin-top: 150px;
+    text-transform: uppercase;
+}
+.paragraph{
+    color: aliceblue;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+.btn{
+    
+    background-color: aliceblue;
+    text-transform: uppercase;
+    display: inline-block;
+   
+    border: 2px solid aliceblue;
+    border-radius:20px;
+    font-size: 25px;
+   margin-left: 43%;
+   color: red;
+   margin-top: 10px;
+}
+.btn:hover{
+    background-color: #ddd;
+}
+.btn2{
+    background-color: aliceblue;
+    text-transform: uppercase;
+    display: inline-block;
+    border: 2px solid rgb(175, 44, 44);
+    border-radius:14px;
+   font-size: 18px;
+   padding: 1%;
+  color:rgb(191, 38, 38);
+}
+.btn2:hover{
+    background-color: #ddd;
+}
+
+header{
+    height: 95vh;
+   
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../img/mountain.jpg.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+ .logo,.header .navbar a{
+    color: beige;
+}
+.logo{
+    margin-bottom: 1px;
+    padding-left: 150px;
+}
+/* .container2{
+
+    margin-top: 90px;
+} */
+ 
+.about{
+    background-color: #263238;
+
+}
+ .navbar .nav-items{
+    float: right;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    /* padding-right: 360px; */
+    /* padding-top: 60px; */
+    /* word-spacing: 18px; */
+    margin-top: 22px;
+    margin-right: 30px;
+   
+}
+/* .nav-items . */
+.navbar::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+ .navbar .nav-item{
+    display: inline-block;
+    text-transform: uppercase;
+    padding-left: 10px;
+}
+ .navbar .logo{
+    float: left;
+    margin-top: 5px;
+    /* padding-left: 360px; */
+    padding-top: 50px;
+    font-weight: 700;
+    font-size: 30px;
+
+}
+
+
+
+    
+   /* ##############################################  section styling ###################################### */
+   .section{
+    /* background: #ddd; */
+    background-color: #ddd;
+    padding: 10rem 0;
+    
+    
+
+   }
+   .container{
+    margin-left: 100px;
+    margin-right: 100px;
+
+   }
+   .header{
+    margin-bottom: 20px;
+   }
+   .row{
+    height: 350px;
+    background: #fff;
+    box-shadow: 5px 5px 20px 0px #aaa;
+   }
+   .row1{
+    margin-bottom:  10rem;
+   }
+   .row1 .img-box, .row2 .text-box{
+    float: left;
+    width: 50%;
+   }
+   .row2 .img-box, .row1 .text-box{
+    float: right;
+    width: 50%;
+   }
+   .row .img-box{
+  
+    height: 100%;
+   }
+   .row::after{
+    content:'' ;
+    display: block;
+    clear: both;
+   }
+   .row .text-box{
+   
+    height: 100%;
+    padding: 30px;
+   }
+   .row .img-box img{
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   }
+   .heading2{
+    font-size: 35px;
+    letter-spacing: 0.15em;
+    word-spacing: 10px;
+    color: brown;
+    
+   
+    text-transform: uppercase;
+
+   }
+   .paragraph2{
+    color: rgb(42, 132, 165);
+    
+    text-transform: capitalize;
+    font-size: 20px;
+   
+   }
+   /* ######################################section */
+   .container2{
+     max-width: 1200px;
+    padding: 0 2rem;
+    margin: auto;
+
+   }
+   .feature{
+    margin-bottom: 100px;
+    margin-top: 100px;
+   }
+ 
+   
+  
+.box{
+    width: 33.33333%;
+    float: left;
+    padding: 4rem;
+    text-align: center;
+}
+.box1, .box3{
+    background-color: #263238;
+    color: #fff;
+}
+.box2{
+    background-color: brown;
+    color: #fff;
+}
+.box-wrapper::after{
+    content: '';
+    display: block;
+    clear: both;
+} 
+.box-wrapper{
+    box-shadow: 5px 5px 20px 0px black;
+}
+p{
+    font-size: 20px;
+}
+/* ###################################footer styling */
+.footer{
+    background-color: #263238;
+    color: #fff;
+    text-align: center;
+}
+.social-media-links i{
+    margin: 2rem;
+    
+}
+/* ############################################ about.html#######################*/
+.abt{
+    padding: 5rem 30rem;
+    letter-spacing: 4px;
+   
+    
+    
+}
+.about-heading::after{
+    content: "";
+    display: block;
+    border: 2px solid #e63946;
+}
+/* #######################################about wrapper styling############## */
+.about-wrapper{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.about-wrapper .left{
+    float: left;
+    width: 50%;
+
+}
+.about-wrapper .right{
+    float: right;
+    width: 50%;
+}
+.about-wrapper::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.about-wrapper li::before{
+    content: "\2713";
+    color: #e63946;
+    font-weight: bold;
+    padding-right: 1rem;
+}
+/* ###################COUNT STYling######################### */
+.counts{
+    margin-top: 3rem;
+   
+    
+}
+.count-items{
+    float: left;
+   
+    
+    width: 25%;
+    text-align: center;
+
+}
+.counts::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.count-items span{
+    font-size: 3rem;
+    font-weight: 600;
+    color: #e63946;
+}
+.count-items p{
+    font-weight: 600;
+    color: #555;
+    font-size: 1.8rem;
+}
+
+/* #####################banner styling######################## */
+.cta-banner{
+    background: linear-gradient(25deg,#d64c7f,#ee4758 50%);
+    color: #f4f4f4;
+    padding: 1rem;
+    box-shadow: 5px 5px 10px #00000058;
+}
+.cta-line{
+    font-weight: 600;
+    font-size: 2rem;
+    margin-top: 1.1rem;
+
+}
+.btn-cta{
+    text-align: center;
+    display: inline-block;
+    font-weight: 300;
+    font-size: 2rem;
+    text-transform: uppercase;
+    border: 4px solid white;
+    padding: 0.3em 2.5em;
+    color: #f4f4f4;
+    letter-spacing: 0.3rem;
+}
+.cta-banner-left{
+    width: 60%;
+    float: left;
+
+}
+.cta-banner-right a{
+    padding-left: 4px;
+    padding-right: 15px;
+}
+.cta-banner-right{
+    width: 40%;
+    float: right;
+    text-align: right;
+    
+   
+}
+.cta-banner::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+
+
+/* ####################contact page styling######################## */
+.contact-form{
+    padding: 10rem 0;
+    background: #f7f7f7;
+
+
+}
+
+.form-wrapper::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.form-wrapper .company-wrapper{
+    height: 750px;
+    margin-top: 30px;
+    margin-left: 10px;
+    
+    
+background: #fff;
+    width: 49%;
+    float: left;
+    text-align: center;
+    padding: 1rem;
+}
+.form-wrapper .company-wrapper i{
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+.form-wrapper .company-wrapper h2{
+    display: inline-block;
+    text-transform: uppercase;
+
+}
+.form-wrapper .company-wrapper img{
+    max-width: 90%;
+    min-height: 20rem;
+    object-fit:cover;
+    object-position: right;
+    margin-top: 1px;
+    max-width: 250px;
+}
+
+/* ###################################form styling################ */
+.form-wrapper.form{
+    height: 750px;
+    font-size: 1.5rem;
+    background: #fff;
+    background: #fff;
+    width: 49%;
+    float: right;
+    text-align: center;
+    padding: 1rem;
+}
+.form-wrapper .address-group{
+    margin-bottom: 3rem;
+
+}
+.form h1::after{
+    content: '';
+    display: block;
+    border: 2px solid #e63946;
+    width: 100%;
+}
+ .form-wrapper .form label {
+    display: block;
+}
+.form-wrapper .form input{
+    padding: 0.5rem;
+    width: 50%;
+}
+.form-wrapper .form .form-group{
+    margin-bottom: 1rem;
+}
+.form-wrapper .form label::after{
+    content: '*';
+    color: #e63946;
+
+}
+.form-wrapper .form textarea{
+    width: 50%;
+    height: 350px;
+    padding: 1rem;
+
+}
+.form-btn{
+    display: '';
+    margin: 0 auto;
+    padding: 0.5em 3em;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    background-color: #e63946;
+    color: #fff;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ********************************madia quaries */
+@media(max-width: 500px){
+    html{
+        font-size: 50%;
+    }
+    .navbar .nav-items, .navbar .logo{
+        float: none;
+        display: block;
+        width: 100%;
+    }
+    .header-content .heading1{
+        display: none;
+    }
+
+/* .header-content p{
+    margin-right: 0.5rem;
+    } */
+    .row{
+        height: auto;
+        width: 100%;
+    }
+    .row .img-box,
+    .row .text-box{
+        float: none;
+        width: 100%;    
+        text-align: center;
+    }
+
+    .feature .box{
+        float: none;
+        width: 100%;
+        text-align: center;
+            box-shadow: 5px 5px 20px 0px black;
+
+    }
+    .feature .box-2,
+    .feature .box-3{
+        margin-top: 7rem;
+    }
+    .box-wrapper{
+            box-shadow: 5px 5px 20px 0px black;
+
+    }
+    .cta-banner-left,
+    .cta-banner-right{
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    .form-wrapper .company-address{
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-bottom: 5rem;
+
+    }
+    .form-wrapper .form{
+        float: none;
+        width: 100%;
+        height: 100%;
+    }
+    
+}
+
+
+@media(min-width:501px) and (max-width:768px){
+    html{
+        font-size: 50%;
+    }
+    p{
+        font-size: 1.8rem;
+    }
+    .navbar .nav-items, .navbar .logo{
+        float: none;
+        display: block;
+        width: 100%;
+    }
+    .header-content .heading1{
+        display: none;
+    }
+
+    .row{
+        height: auto;
+        width: 100%;
+    }
+    .row .img-box,
+    .row .text-box{
+        float: none;
+        width: 100%;    
+        text-align: center;
+    }
+
+    .feature .box{
+        float: none;
+        width: 100%;
+        text-align: center;
+            box-shadow: 5px 5px 20px 0px black;
+
+    }
+    .feature .box-2,
+    .feature .box-3{
+        margin-top: 7rem;
+    }
+    .box-wrapper{
+            box-shadow: 5px 5px 20px 0px black;
+
+    }
+    .cta-banner-left,
+    .cta-banner-right{
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    .form-wrapper .company-address{
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-bottom: 5rem;
+
+    }
+    .form-wrapper .form {
+
+        float: none;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+
+
+@media (min-width: 769px) and (max-width: 1200px) {
+    .section,
+    .container2 {
+        padding: 0 4rem;
+    }
+    .navbar .nav-items {
+        padding-right: 2rem;
+    }
+}
+
+.navbar .nav-items {
+    padding: 2rem;
+    text-align: center;
+}
+.section,
+.container2 {
+    max-width: 1200px;
+    padding: 0 2rem;
+    margin: auto;
+}
+.header-content {
+    text-align: center;
+    /* align-self: center; */
+    margin-top: 10rem;
+}
+.header-content a{
+    margin-right: 490px;
+    align-content: center;
+    /* text-align: center; */
+}
+
+
+
